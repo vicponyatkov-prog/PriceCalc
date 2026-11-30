@@ -32,7 +32,6 @@ export function ProductConfigurator({ category, draft, onChange, onAdd }: Produc
     <section className="configurator-card" aria-labelledby="configurator-title">
       <div className="configurator-heading">
         <div>
-          <p className="eyebrow">Настройка услуги</p>
           <h2 id="configurator-title">{categoryTitle}</h2>
           <p className="section-description">{masterConfig.categories[category].description}</p>
         </div>
