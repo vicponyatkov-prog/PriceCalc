@@ -8,13 +8,19 @@ interface PriceSummaryBarProps {
   itemLabel: string;
   canAdd: boolean;
   cartCount: number;
+  minimumRemaining: number;
   onAdd: () => void;
   onOpenCart: () => void;
 }
 
-export function PriceSummaryBar({ price, itemLabel, canAdd, cartCount, onAdd, onOpenCart }: PriceSummaryBarProps) {
+export function PriceSummaryBar({ price, itemLabel, canAdd, cartCount, minimumRemaining, onAdd, onOpenCart }: PriceSummaryBarProps) {
   return (
     <div className="sticky-summary-wrap">
+      {minimumRemaining > 0 && (
+        <div className="minimum-order-hint page-width" role="status">
+          До минимального заказа осталось {formatRubles(minimumRemaining)} — добавьте ещё одну позицию
+        </div>
+      )}
       <div className="sticky-summary page-width">
         <div className="summary-current">
           <span className="summary-caption">Предварительно · {itemLabel}</span>
