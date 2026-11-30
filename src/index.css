@@ -413,3 +413,77 @@ iframe[src*="netlify"] {
 }
 
 
+
+
+/* Consumer feedback: quieter labels, unified footer and contextual guidance */
+.brand-geo {
+  color: var(--text-muted);
+  font-size: 11px;
+  font-weight: 450;
+  letter-spacing: 0;
+}
+.geo-home, .geo-join, .geo-cover { color: inherit; font-weight: inherit; }
+
+.configurator-heading { align-items: flex-start; }
+.drawer-header { align-items: center; }
+.footer-main {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 20px;
+}
+.footer-details { justify-content: center; }
+.footer-copyright {
+  grid-column: 1 / -1;
+  color: var(--text-muted);
+  font-size: 10px;
+  text-align: center;
+  white-space: nowrap;
+}
+.minimum-order-hint {
+  margin: 0 auto 7px;
+  padding: 0;
+  color: var(--accent-color);
+  font-size: 11px;
+  line-height: 1.35;
+  text-align: center;
+  animation: minimum-hint-in 240ms cubic-bezier(.2,.8,.2,1) both;
+}
+@keyframes minimum-hint-in {
+  from { opacity: 0; transform: translateY(7px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .minimum-order-hint { animation: none; }
+}
+@media (max-width: 720px) {
+  .intro-description { display: none; }
+  .how-item:first-child p,
+  .how-item:last-child p { display: none; }
+  .form-heading .eyebrow { display: none; }
+  .footer-main {
+    grid-template-columns: 1fr auto;
+    gap: 14px 12px;
+  }
+  .footer-brand { flex: initial; }
+  .footer-details {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 9px 14px;
+  }
+  .footer-copyright {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+  .minimum-order-hint {
+    margin-bottom: 6px;
+    font-size: 10px;
+  }
+  .site-footer { padding-bottom: calc(126px + env(safe-area-inset-bottom)); }
+}
+@media (max-width: 390px) {
+  .brand-geo { font-size: 9px; }
+  .footer-details { gap: 8px 11px; }
+}
