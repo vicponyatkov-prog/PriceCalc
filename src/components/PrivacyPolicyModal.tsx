@@ -126,12 +126,6 @@ export function PrivacyPolicyModal({ onClose }: PrivacyPolicyModalProps) {
               </p>
             </li>
           </ol>
-
-          <p className="policy-disclaimer">
-            Перед публикацией сайта замените в <code>src/config/masterConfig.ts</code> поля{' '}
-            <strong>legalName</strong>, <strong>inn</strong>, <strong>email</strong> и{' '}
-            <strong>siteUrl</strong> на фактические реквизиты Оператора.
-          </p>
         </div>
 
         <button className="policy-close-button" type="button" onClick={onClose}>Понятно</button>
