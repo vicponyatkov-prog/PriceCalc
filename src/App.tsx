@@ -216,6 +216,7 @@ export default function App() {
             )}
           </div>
 
+          <p className="minimum-order-note">Минимальная стоимость чистки — {masterConfig.rules.minOrderAmount.toLocaleString('ru-RU')} ₽. Выезд за город рассчитывается отдельно.</p>
           <CategoryTabs activeCategory={activeCategory} onChange={setActiveCategory} />
           <ProductConfigurator
             category={activeCategory}
@@ -236,7 +237,7 @@ export default function App() {
           </div>
           <div className="how-item">
             <span className="how-icon"><span className="photo-icon">▧</span></span>
-            <div><strong>Пришлите фото</strong><p>Мастер уточнит состояние и подтвердит цену</p></div>
+            <div><strong>Фото — по запросу</strong><p>Мастер подскажет, если нужно показать загрязнения или предмет</p></div>
           </div>
         </section>
       </main>
