@@ -60,9 +60,7 @@ export function CartDrawer({
     }}>
       <aside className="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
         <div className="drawer-header">
-          <div>
-            <h2 id="cart-title">Заказ <span>({totals.itemCount})</span></h2>
-          </div>
+          <h2 id="cart-title">Заказ <span>({totals.itemCount})</span></h2>
           <button className="icon-button" type="button" onClick={onClose} aria-label="Закрыть заказ">
             <X size={21} />
           </button>
