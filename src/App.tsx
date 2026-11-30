@@ -216,6 +216,7 @@ export default function App() {
             )}
           </div>
 
+          <p className="minimum-order-note">Минимальная стоимость чистки — {masterConfig.rules.minOrderAmount.toLocaleString('ru-RU')} ₽. Выезд за город рассчитывается отдельно.</p>
           <CategoryTabs activeCategory={activeCategory} onChange={setActiveCategory} />
           <ProductConfigurator
             category={activeCategory}
