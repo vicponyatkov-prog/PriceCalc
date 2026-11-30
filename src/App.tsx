@@ -237,7 +237,7 @@ export default function App() {
           </div>
           <div className="how-item">
             <span className="how-icon"><span className="photo-icon">▧</span></span>
-            <div><strong>Пришлите фото</strong><p>Мастер уточнит состояние и подтвердит цену</p></div>
+            <div><strong>Фото — по запросу</strong><p>Мастер подскажет, если нужно показать загрязнения или предмет</p></div>
           </div>
         </section>
       </main>
