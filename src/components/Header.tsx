@@ -27,7 +27,7 @@ export function Header({ itemCount, onOpenCart }: HeaderProps) {
           className="brand-lockup"
           href="#top"
           onClick={scrollToTop}
-          aria-label={`${masterConfig.brandName}. База: ${masterConfig.homeCity}. Охват: ${masterConfig.coverageArea}. Наверх страницы`}
+          aria-label={`${masterConfig.brandName}. ${masterConfig.homeCity}. Наверх страницы`}
         >
           <span className="brand-mark" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none">
@@ -45,11 +45,7 @@ export function Header({ itemCount, onOpenCart }: HeaderProps) {
           </span>
           <span className="brand-copy">
             <strong>{masterConfig.brandName}</strong>
-            <small className="brand-geo">
-              <span className="geo-home">{masterConfig.homeCity}</span>
-              <span className="geo-join">и</span>
-              <span className="geo-cover">{masterConfig.coverageArea}</span>
-            </small>
+            <small className="brand-geo">{masterConfig.homeCity}</small>
           </span>
         </a>
 
