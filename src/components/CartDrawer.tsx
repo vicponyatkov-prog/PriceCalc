@@ -61,7 +61,6 @@ export function CartDrawer({
       <aside className="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
         <div className="drawer-header">
           <div>
-            <p className="eyebrow">Ваш выбор</p>
             <h2 id="cart-title">Заказ <span>({totals.itemCount})</span></h2>
           </div>
           <button className="icon-button" type="button" onClick={onClose} aria-label="Закрыть заказ">
@@ -120,7 +119,7 @@ export function CartDrawer({
                 <strong>{totals.cleaningTotal === null ? 'Оценка по фото' : `${totals.minimumApplied ? 'от ' : ''}${formatRubles(totals.cleaningTotal)}`}</strong>
               </div>
               {totals.minimumApplied && (
-                <p className="minimum-note">Сработал минимальный заказ — {formatRubles(masterConfig.rules.minOrderAmount)}. Выезд рассчитывается отдельно.</p>
+                <p className="minimum-note">До минимального заказа не хватает {formatRubles(masterConfig.rules.minOrderAmount - totals.knownSubtotal)}. Добавьте ещё одну позицию.</p>
               )}
               {totals.travelFee > 0 && (
                 <div className="total-line">
@@ -135,7 +134,7 @@ export function CartDrawer({
                 <span>Предварительный итог</span>
                 <strong>{getTotalLabel(totals)}</strong>
               </div>
-              <p className="preliminary-note">Мастер подтвердит итоговую стоимость при согласовании заявки. Фото могут понадобиться для нестандартных предметов и сложных загрязнений.</p>
+              <p className="preliminary-note">Финальную стоимость мастер подтвердит после просмотра фотографий.</p>
             </div>
 
             <OrderForm
