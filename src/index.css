@@ -416,3 +416,18 @@ iframe[src*="netlify"] {
 @media (max-width: 720px) {
   .text-input { font-size: 16px; }
 }
+
+
+.minimum-order-note {
+  margin: 0 0 13px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  color: var(--text-secondary);
+  background: color-mix(in srgb, var(--surface) 72%, transparent);
+  font-size: 11px;
+  line-height: 1.45;
+}
+@media (max-width: 720px) {
+  .minimum-order-note { margin-bottom: 10px; padding: 9px 11px; font-size: 11px; }
+}
