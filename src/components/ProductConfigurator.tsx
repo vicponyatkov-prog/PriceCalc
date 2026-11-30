@@ -83,7 +83,7 @@ export function ProductConfigurator({ category, draft, onChange, onAdd }: Produc
         <div className="setting-row">
           <div className="setting-copy">
             <strong>Сильные загрязнения или запахи</strong>
-            <span>Доплата {masterConfig.rules.heavyDirtPercent}% к базовой цене</span>
+            <span>{category === 'other' ? 'Укажите это для оценки мастером по фото' : `Доплата ${masterConfig.rules.heavyDirtPercent}% к базовой цене; итог подтвердит мастер`}</span>
           </div>
           <button
             className={`switch ${draft.heavyDirt ? 'is-on' : ''}`}
