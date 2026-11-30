@@ -193,7 +193,7 @@ export default function App() {
       <main className="page-width main-content">
         <section className="intro-section">
           <div>
-            <p className="intro-location">Выездная химчистка · {masterConfig.city}</p>
+            <p className="intro-location">Выездная химчистка</p>
             <h1>Вернём мебели<br className="desktop-break" /> свежий вид</h1>
             <p className="intro-description">Выберите предметы, настройте параметры и узнайте предварительную стоимость. Фото отправите мастеру в мессенджере.</p>
           </div>
@@ -216,7 +216,6 @@ export default function App() {
             )}
           </div>
 
-          <p className="minimum-order-note">Минимальная стоимость чистки — {masterConfig.rules.minOrderAmount.toLocaleString('ru-RU')} ₽. Выезд за город рассчитывается отдельно.</p>
           <CategoryTabs activeCategory={activeCategory} onChange={setActiveCategory} />
           <ProductConfigurator
             category={activeCategory}
@@ -247,6 +246,7 @@ export default function App() {
         itemLabel={activeLabel}
         canAdd={activeCategory !== 'other' || Boolean(activeDraft.customName.trim())}
         cartCount={cartItemCount}
+        minimumRemaining={cart.length > 0 && totals.minimumApplied ? masterConfig.rules.minOrderAmount - totals.knownSubtotal : 0}
         onAdd={addCurrentItem}
         onOpenCart={() => setDrawerOpen(true)}
       />

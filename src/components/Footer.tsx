@@ -15,7 +15,7 @@ export function Footer({ darkMode, onToggleTheme }: FooterProps) {
       <div className="footer-main">
         <div className="footer-brand">
           <strong>{masterConfig.brandName}</strong>
-          <span>Выездная химчистка мягкой мебели · мастер {masterConfig.masterName}</span>
+          <span>Выездная химчистка мягкой мебели</span>
         </div>
         <div className="footer-details">
           <span><MapPin size={15} /> {masterConfig.city}</span>
@@ -26,10 +26,7 @@ export function Footer({ darkMode, onToggleTheme }: FooterProps) {
           {darkMode ? <Sun size={17} /> : <Moon size={17} />}
           <span>{darkMode ? 'Светлая тема' : 'Тёмная тема'}</span>
         </button>
-      </div>
-      <div className="footer-bottom">
-        <span>© {new Date().getFullYear()} {masterConfig.brandName}</span>
-        <span>Расчёт предварительный. Точную стоимость подтвердит мастер.</span>
+        <span className="footer-copyright">© {new Date().getFullYear()} {masterConfig.brandName}</span>
       </div>
     </footer>
   );
