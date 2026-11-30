@@ -135,7 +135,7 @@ export function CartDrawer({
                 <span>Предварительный итог</span>
                 <strong>{getTotalLabel(totals)}</strong>
               </div>
-              <p className="preliminary-note">Финальную стоимость мастер подтвердит после просмотра фотографий.</p>
+              <p className="preliminary-note">Мастер подтвердит итоговую стоимость при согласовании заявки. Фото могут понадобиться для нестандартных предметов и сложных загрязнений.</p>
             </div>
 
             <OrderForm
